@@ -1,0 +1,47 @@
+
+c
+java:S1192"GDefine a constant instead of duplicating this literal "banana" 3 times.(¡˜ä38Ä‘å€ˆ3
+b
+java:S1192"FDefine a constant instead of duplicating this literal "apple" 4 times.(¡˜ä38Å‘å€ˆ3
+{	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(íÚîüÿÿÿÿ8Æ‘å€ˆ3
+V
+java:S1854O"9Remove this useless assignment to local variable "listo".(½Üæî8Î‘å€ˆ3
+]
+java:S1854<"@Remove this useless assignment to local variable "intersection".(Ãš®¡8Î‘å€ˆ3
+X
+java:S1854'";Remove this useless assignment to local variable "pattern".(¨…Ô¼8Î‘å€ˆ3
+T
+java:S1854%"7Remove this useless assignment to local variable "str".(Ö¼İã8Î‘å€ˆ3
+L	java:S106"+Replace this use of System.out by a logger.(‚é€Şûÿÿÿÿ8Ğ‘å€ˆ3
+G	java:S106"+Replace this use of System.out by a logger.(Û³Ã»8Ğ‘å€ˆ3
+H
+java:S2201""+The return value of "collect" must be used.(˜©â8Ñ‘å€ˆ3
+E
+java:S1481%"(Remove this unused "str" local variable.(Ö¼İã8Ñ‘å€ˆ3
+I
+java:S1481'",Remove this unused "pattern" local variable.(¨…Ô¼8Ò‘å€ˆ3
+o
+java:S6204,"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(œçÖß8Ò‘å€ˆ3
+p
+java:S1602*"SRemove useless curly braces around statement and then remove useless return keyword(èÅŒÅ8Ò‘å€ˆ3
+L	java:S1061"+Replace this use of System.out by a logger.( ²º¯ûÿÿÿÿ8Ó‘å€ˆ3
+H
+java:S22017"+The return value of "collect" must be used.(–¬¼‰8Ó‘å€ˆ3
+o
+java:S6204="RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(‡‚éú8Õ‘å€ˆ3
+N
+java:S1481<"1Remove this unused "intersection" local variable.(Ãš®¡8Õ‘å€ˆ3
+L	java:S106@"+Replace this use of System.out by a logger.(àÛşäıÿÿÿÿ8Õ‘å€ˆ3
+G	java:S106H"+Replace this use of System.out by a logger.(ßåÀ8Ö‘å€ˆ3
+L	java:S106M"+Replace this use of System.out by a logger.(Ö¼şïıÿÿÿÿ8Ö‘å€ˆ3
+G
+java:S1481O"*Remove this unused "listo" local variable.(½Üæî8Ö‘å€ˆ3
+t
+java:S6204P"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(´–ÇÚüÿÿÿÿ8Ö‘å€ˆ3
+G	java:S106Q"+Replace this use of System.out by a logger.(€†­ğ8×‘å€ˆ3
+L	java:S106T"+Replace this use of System.out by a logger.(ã¿¢Ôùÿÿÿÿ8×‘å€ˆ3
+>
+java:S1116W"Remove this empty statement.(Åñ­õşÿÿÿÿ8×‘å€ˆ3
+G	java:S106X"+Replace this use of System.out by a logger.(äµòö8×‘å€ˆ3
+`
+java:S1128"CRemove this unused import 'java.util.concurrent.CompletableFuture'.(ôŞä´8¸§å€ˆ3
